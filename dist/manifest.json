@@ -26,13 +26,13 @@
                   },
                   {
                       "path":  "bin/Module.dll",
-                      "size":  5420032,
-                      "sha256":  "6d8e11ac6a9fc11d504a91d4d818be8a06194c512d85b93a78405ad117d44e8b"
+                      "size":  5420544,
+                      "sha256":  "8d0748af51debeafeac301878619a7ef3946112220a9ce6d012430da3f68d25a"
                   },
                   {
                       "path":  "bin/RobloxPlayerBeta.dll",
-                      "size":  38638592,
-                      "sha256":  "05c330d3dfa32bf9cc676f5c7fb8b7344744965e825b1a8755a81e3acb13f478"
+                      "size":  38642176,
+                      "sha256":  "f512e02a9b11b939fe39ecd737c8a944afff6ff7a044df1b392dc2dddc46b6ee"
                   },
                   {
                       "path":  "Emoji.Wpf.dll",
