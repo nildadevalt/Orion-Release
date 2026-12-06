@@ -11,6 +11,11 @@
                       "name":  "RobloxPlayerBeta.dll",
                       "sha256":  "F512E02A9B11B939FE39ECD737C8A944AFFF6FF7A044DF1B392DC2DDDC46B6EE",
                       "size":  38642176
+                  },
+                  {
+                      "name":  "decompiler.exe",
+                      "sha256":  "5E8E090766AEEE227CC9579A1D086D825955E23A606795EEB58BAB15C1990990",
+                      "size":  9968128
                   }
               ]
 }

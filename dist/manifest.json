@@ -25,6 +25,11 @@
                       "sha256":  "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
                   },
                   {
+                      "path":  "bin/decompiler.exe",
+                      "size":  9968128,
+                      "sha256":  "5e8e090766aeee227cc9579a1d086d825955e23a606795eeb58bab15c1990990"
+                  },
+                  {
                       "path":  "bin/Module.dll",
                       "size":  5423616,
                       "sha256":  "dced6e8072a27e970d28cb0216fc2b1719fe8ad5f280078e038246cbc9831ba5"
@@ -81,8 +86,8 @@
                   },
                   {
                       "path":  "Orion.dll",
-                      "size":  6534656,
-                      "sha256":  "146eec9d3592ed841fa69cc1e7bdd6df16947b17b3a2e1c8098443fa23d8b4d3"
+                      "size":  6537216,
+                      "sha256":  "be8a5940c7ccf0dee5d67e1bcde6e8ebc0a7f15249efcda33014a115603411b7"
                   },
                   {
                       "path":  "Orion.exe",
