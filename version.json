@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.5",
-    "notes":  "Orion 1.0.5: new orb mark, ASCII backdrop option, F9 console hotkey, violation cleaner.",
+    "version":  "1.0.6",
+    "notes":  "Orion 1.0.6: F9 opens the console over the client, in-client panel is opt-in.",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "6D8E11AC6A9FC11D504A91D4D818BE8A06194C512D85B93A78405AD117D44E8B",
-                      "size":  5420032
+                      "sha256":  "8D0748AF51DEBEAFEAC301878619A7EF3946112220A9CE6D012430DA3F68D25A",
+                      "size":  5420544
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
