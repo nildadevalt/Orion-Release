@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.7",
-    "notes":  "Orion 1.0.7: bare mark in the app chrome, F9 console over the client, panel opt-in.",
+    "version":  "1.0.8",
+    "notes":  "Orion 1.0.8: new installer, Windows uninstall entry, GitHub release feed.",
     "files":  [
                   {
                       "name":  "Module.dll",
@@ -14,8 +14,8 @@
                   },
                   {
                       "name":  "Orion-Setup.exe",
-                      "sha256":  "22AF2F973DFF0AEF5D891C2F57C3FC7A73A52DBCE7E637C25434141801A7581B",
-                      "size":  846848
+                      "sha256":  "952FF0CB7DCCDB1C082DE4C379325C727E53E7DADA42AECD76B2EEA1EC123EA9",
+                      "size":  1068032
                   }
               ]
 }
