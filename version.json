@@ -11,11 +11,6 @@
                       "name":  "RobloxPlayerBeta.dll",
                       "sha256":  "F512E02A9B11B939FE39ECD737C8A944AFFF6FF7A044DF1B392DC2DDDC46B6EE",
                       "size":  38642176
-                  },
-                  {
-                      "name":  "Orion-Setup.exe",
-                      "sha256":  "50F0612459A7DC8D9C681018B6857B710D3448B7B0CEBE54AFDBBDB70C4F7573",
-                      "size":  1070080
                   }
               ]
 }
