@@ -81,8 +81,8 @@
                   },
                   {
                       "path":  "Orion.dll",
-                      "size":  6529536,
-                      "sha256":  "a2dc8b685b1414b039952eb894ec6f440f6c30d7c9052fe9a439e34afd4fb8ef"
+                      "size":  6530048,
+                      "sha256":  "c99b8d65d30caa42da88e1a5c10573dbc6291428ca141b1e0b964a7e2332779b"
                   },
                   {
                       "path":  "Orion.exe",
