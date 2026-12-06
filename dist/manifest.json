@@ -27,7 +27,7 @@
                   {
                       "path":  "bin/Module.dll",
                       "size":  5423616,
-                      "sha256":  "584a82c7556d6afa9084b3cf79d19b04c8c9ecf6e3583e6c15677637763e7033"
+                      "sha256":  "f513d452b018849dfa6ea1e967819afe79863ab23ac7eb7344dbd657f668c878"
                   },
                   {
                       "path":  "bin/RobloxPlayerBeta.dll",
@@ -82,12 +82,12 @@
                   {
                       "path":  "Orion.dll",
                       "size":  6534656,
-                      "sha256":  "5bc7c6edd740b2e053ea13e00cf665bd1d15ebc00ac012bb4566b8d5a9eb7b88"
+                      "sha256":  "72afcc381c60e927a54b04f086946b26388150a73c0f3ae2002bc5f583c8fef8"
                   },
                   {
                       "path":  "Orion.exe",
                       "size":  232448,
-                      "sha256":  "d0f8bc83e6612b612c3a0e7696e7917eb77c654118d3f466aeb2c327e4f5131a"
+                      "sha256":  "82ac03dcecfe4b065cfce7d57c6bb16c955d8402c59970b2316f27dd2ebe6134"
                   },
                   {
                       "path":  "Orion.runtimeconfig.json",
