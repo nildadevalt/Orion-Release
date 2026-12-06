@@ -1,0 +1,21 @@
+{
+    "version":  "1.0.5",
+    "notes":  "Orion 1.0.5: new orb mark, ASCII backdrop option, F9 console hotkey, violation cleaner.",
+    "files":  [
+                  {
+                      "name":  "Module.dll",
+                      "sha256":  "6D8E11AC6A9FC11D504A91D4D818BE8A06194C512D85B93A78405AD117D44E8B",
+                      "size":  5420032
+                  },
+                  {
+                      "name":  "RobloxPlayerBeta.dll",
+                      "sha256":  "F512E02A9B11B939FE39ECD737C8A944AFFF6FF7A044DF1B392DC2DDDC46B6EE",
+                      "size":  38642176
+                  },
+                  {
+                      "name":  "Orion-Setup.exe",
+                      "sha256":  "22AF2F973DFF0AEF5D891C2F57C3FC7A73A52DBCE7E637C25434141801A7581B",
+                      "size":  846848
+                  }
+              ]
+}
