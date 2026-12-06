@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.6",
-    "notes":  "Orion 1.0.6: F9 opens the console over the client, in-client panel is opt-in.",
+    "version":  "1.0.7",
+    "notes":  "Orion 1.0.7: bare mark in the app chrome, F9 console over the client, panel opt-in.",
     "files":  [
                   {
                       "name":  "Module.dll",
