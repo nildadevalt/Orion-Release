@@ -6,7 +6,7 @@ the installed copy.
 
 | file | what it is |
 | --- | --- |
-| `version.json` | version, notes, and the sha256 of every payload |
+| `version.json` | version, target client version, notes, and the sha256 of every payload |
 | `Module.dll` | the native module the client loads |
 | `RobloxPlayerBeta.dll` | the patched client DLL |
 | `Orion-Setup.exe` | framework-dependent installer |

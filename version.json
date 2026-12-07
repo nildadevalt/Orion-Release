@@ -1,16 +1,17 @@
 {
     "version":  "1.0.8",
-    "notes":  "Orion 1.0.8: new installer, Windows uninstall entry, GitHub release feed.",
+    "notes":  "Orion app auto-updater + Orion module 1.1.2; RakNet/oth/MarketplaceService purchase + internal UI gates; bytecode spoof fix; remove auto attach; target version-a6be0dc9d0dd480e.",
+    "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "DCED6E8072A27E970D28CB0216FC2B1719FE8AD5F280078E038246CBC9831BA5",
-                      "size":  5423616
+                      "sha256":  "826A12BEF5B0521727B31F4FB8193CA4D5A089F31DCED9F9E68734E0F12386FE",
+                      "size":  5427712
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
-                      "sha256":  "F512E02A9B11B939FE39ECD737C8A944AFFF6FF7A044DF1B392DC2DDDC46B6EE",
-                      "size":  38642176
+                      "sha256":  "5381A6894F27D5AD8BF08F5E1734ECF31957F2A99D46D48E486336EE80FABEF1",
+                      "size":  36477440
                   },
                   {
                       "name":  "decompiler.exe",
