@@ -14,3 +14,5 @@ the installed copy.
 Payloads are build artifacts. Nothing here is hand edited: `UI/tools/stage_release.ps1`
 regenerates the hashes, and a push only happens after the build it describes has been
 run against a live client.
+
+**special thanks to: @ezanism**
