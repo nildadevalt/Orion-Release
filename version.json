@@ -1,11 +1,11 @@
-{
+﻿{
     "version":  "1.0.8",
     "notes":  "Orion app auto-updater + Orion module 1.1.2; RakNet/oth/MarketplaceService purchase + internal UI gates; bytecode spoof fix; remove auto attach; target version-a6be0dc9d0dd480e.",
     "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "826A12BEF5B0521727B31F4FB8193CA4D5A089F31DCED9F9E68734E0F12386FE",
+                      "sha256":  "332D9EF5D4641736B31E8C8F2F8FD3AA37AC61040898B26F42AA8749C49134A2",
                       "size":  5427712
                   },
                   {
