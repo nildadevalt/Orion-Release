@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.11",
-    "notes":  "Orion module 1.1.7: Luau integrity fix - registry tag bits preserved and TString::lowBits initialized the way the client VM does, so injected string activity no longer clears the gc-object violation bit (ALuauReader 0x70000007 clean).",
+    "version":  "1.0.12",
+    "notes":  "Orion module 1.1.8: require() works on game ModuleScripts again - a per-VM wrapper opens the ScriptContext bypass only for the duration of the call and closes it right after (ReqBypass off at rest), and the script-to-thread lookups behind getsenv/gettenv/getscriptthread only accept live threads, so debUNC scores 100% while ALuauReader and detect_logger stay clean (0x7).",
     "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "90824E1F4871A7307BAD863DD1A90B031F048B93D475C28615D3943C9DF05AB9",
-                      "size":  5422080
+                      "sha256":  "04E1CCC8BD39E227559B04FAAFCEE00BBA1F1D8EF8BC82D0776416F71485E0C0",
+                      "size":  5425152
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
