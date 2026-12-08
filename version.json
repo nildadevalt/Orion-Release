@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.13",
-    "notes":  "Orion module 1.1.9: the Synapse syn table now exposes real request/http_request, protect_gui/unprotect_gui, set/get_thread_identity and queue_on_teleport instead of only websocket - every alias is backed by the executor\u0027s existing implementation, so scripts that branch on syn stop hitting nil. require() keeps the scoped ScriptContext bypass (ReqBypass off at rest); Luraph 15.2 compiles and runs clean, the Luarmor V4 bootstrapper runs through its auth HTTP, debUNC scores 100% (0 failed, 0 missing), and ALuauReader/detect_logger stay clean (0x7).",
+    "version":  "1.0.14",
+    "notes":  "Orion module 1.1.9 maintenance build: same detection fix set as 1.0.13, rebuilt after local verification - Luau registry tag bits keep the violation word at 0x7, require() uses a scoped ScriptContext bypass (ReqBypass off at rest), getsenv/gettenv/getscriptthread only accept live threads, and the syn table exposes real request/http_request, protect_gui/unprotect_gui, set/get_thread_identity and queue_on_teleport. In-client run of this exact Module.dll: debUNC v2.14.0 100% (210 passed, 0 failed, 0 missing), ALuauReader 0x7 clean, detect_logger clean with require bypass=1 count 0, and a 1.1.9 CHANGELOG.md now ships in the module tree.",
     "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "59647A080CBF00A57159FBB149D6EF29C0272AB824C4D9D6E7F279928DE67747",
-                      "size":  5426176
+                      "sha256":  "C83F1EFE7390372AFC9BA0AD3EDFFF5B07F502903A9CB1436C6F7A52523880E4",
+                      "size":  5425152
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
