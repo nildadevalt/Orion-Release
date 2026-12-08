@@ -1,6 +1,6 @@
 {
     "version":  "1.0.14",
-    "notes":  "Orion module 1.1.9 maintenance build: same detection fix set as 1.0.13, rebuilt after local verification - Luau registry tag bits keep the violation word at 0x7, require() uses a scoped ScriptContext bypass (ReqBypass off at rest), getsenv/gettenv/getscriptthread only accept live threads, and the syn table exposes real request/http_request, protect_gui/unprotect_gui, set/get_thread_identity and queue_on_teleport. In-client run of this exact Module.dll: debUNC v2.14.0 100% (210 passed, 0 failed, 0 missing), ALuauReader 0x7 clean, detect_logger clean with require bypass=1 count 0, and a 1.1.9 CHANGELOG.md now ships in the module tree.",
+    "notes":  "Orion module 1.1.9 maintenance build: same detection fix set as 1.0.13, rebuilt after local verification - Luau registry tag bits keep the violation word at 0x7, require() uses a scoped ScriptContext bypass (ReqBypass off at rest), getsenv/gettenv/getscriptthread only accept live threads, and the syn table exposes real request/http_request, protect_gui/unprotect_gui, set/get_thread_identity and queue_on_teleport. In-client run of this exact Module.dll: debUNC v2.14.0 100% (210 passed, 0 failed, 0 missing), ALuauReader 0x7 clean, detect_logger clean with require bypass=1 count 0.",
     "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
