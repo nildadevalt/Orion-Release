@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.9",
-    "notes":  "Orion module 1.1.5: auto-updater removed, F9 dev console passthrough, feature gates; emulator rebuild for version-a6be0dc9d0dd480e.",
+    "version":  "1.0.10",
+    "notes":  "Orion module 1.1.6: XOR-hardened strings, release logging behind %APPDATA%\\Orion\\logs.on, StartVideoCaptureAsync and PromptAgeCheck blocked; auto-updater stays removed.",
     "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "1A0C890667BD7CCA540803F5E6A4B1259320F8D250F9E142641A84D4E12A5DCB",
-                      "size":  5431808
+                      "sha256":  "AF35B538DF05B58C84B572090A32E9A6E6C5EB10DA9D3675118E965CBF3970F2",
+                      "size":  5421056
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
