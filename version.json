@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.10",
-    "notes":  "Orion module 1.1.6: XOR-hardened strings, release logging behind %APPDATA%\\Orion\\logs.on, StartVideoCaptureAsync and PromptAgeCheck blocked; auto-updater stays removed.",
+    "version":  "1.0.11",
+    "notes":  "Orion module 1.1.7: Luau integrity fix - registry tag bits preserved and TString::lowBits initialized the way the client VM does, so injected string activity no longer clears the gc-object violation bit (ALuauReader 0x70000007 clean).",
     "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "AF35B538DF05B58C84B572090A32E9A6E6C5EB10DA9D3675118E965CBF3970F2",
-                      "size":  5421056
+                      "sha256":  "90824E1F4871A7307BAD863DD1A90B031F048B93D475C28615D3943C9DF05AB9",
+                      "size":  5422080
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
