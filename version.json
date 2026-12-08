@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.12",
-    "notes":  "Orion module 1.1.8: require() works on game ModuleScripts again - a per-VM wrapper opens the ScriptContext bypass only for the duration of the call and closes it right after (ReqBypass off at rest), and the script-to-thread lookups behind getsenv/gettenv/getscriptthread only accept live threads, so debUNC scores 100% while ALuauReader and detect_logger stay clean (0x7).",
+    "version":  "1.0.13",
+    "notes":  "Orion module 1.1.9: the Synapse syn table now exposes real request/http_request, protect_gui/unprotect_gui, set/get_thread_identity and queue_on_teleport instead of only websocket - every alias is backed by the executor\u0027s existing implementation, so scripts that branch on syn stop hitting nil. require() keeps the scoped ScriptContext bypass (ReqBypass off at rest); Luraph 15.2 compiles and runs clean, the Luarmor V4 bootstrapper runs through its auth HTTP, debUNC scores 100% (0 failed, 0 missing), and ALuauReader/detect_logger stay clean (0x7).",
     "clientVersion":  "version-a6be0dc9d0dd480e",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "04E1CCC8BD39E227559B04FAAFCEE00BBA1F1D8EF8BC82D0776416F71485E0C0",
-                      "size":  5425152
+                      "sha256":  "59647A080CBF00A57159FBB149D6EF29C0272AB824C4D9D6E7F279928DE67747",
+                      "size":  5426176
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
