@@ -1,8 +1,8 @@
 {
     "app":  "Orion",
     "entry":  "Orion.exe",
-    "version":  "1.0.14",
-    "clientVersion":  "version-a6be0dc9d0dd480e",
+    "version":  "1.0.15",
+    "clientVersion":  "version-c1f9d027352b4852",
     "dirs":  [
                  "bin",
                  "runtimes/win-x64/native",
@@ -32,13 +32,13 @@
                   },
                   {
                       "path":  "bin/Module.dll",
-                      "size":  5425152,
-                      "sha256":  "c83f1efe7390372afc9ba0ad3edfff5b07f502903a9cb1436c6f7a52523880e4"
+                      "size":  25328640,
+                      "sha256":  "5c5ee66cc35e16aa0e3041cbef347aef2eef1cadc816bf537fcd0ec1210c088a"
                   },
                   {
                       "path":  "bin/RobloxPlayerBeta.dll",
-                      "size":  36481024,
-                      "sha256":  "3705c52bdea5c11371d52f9564a51c082e3af9c9e9a5a456dbb18b1b8924f761"
+                      "size":  38036992,
+                      "sha256":  "7e561bc16d358b998d03d2a6b3518a32184c1c81c7a8f80fbdc276f204ed0d2d"
                   },
                   {
                       "path":  "Emoji.Wpf.dll",
@@ -87,13 +87,13 @@
                   },
                   {
                       "path":  "Orion.dll",
-                      "size":  6537216,
-                      "sha256":  "f5b4be43e4ac85c989d4edb51c4c8e35dbf3096ad17142cd6f72a677a5fae4a2"
+                      "size":  6368256,
+                      "sha256":  "02bc26257a0ab8e15945709fb539d0f579945672474f41e26993c8c8733336a0"
                   },
                   {
                       "path":  "Orion.exe",
-                      "size":  232448,
-                      "sha256":  "c972e7ec8d083db1b875c377f7f8186bfe0abc7ce704bd0ad400a0b1fcf66d67"
+                      "size":  236544,
+                      "sha256":  "c5c54d55a85bc76e8e5887cbea1762fedadfe706ca6d1d0487234b88a7e5a1a6"
                   },
                   {
                       "path":  "Orion.runtimeconfig.json",

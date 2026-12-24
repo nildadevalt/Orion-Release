@@ -1,17 +1,17 @@
 {
-    "version":  "1.0.14",
-    "notes":  "Orion module 1.1.9 maintenance build: same detection fix set as 1.0.13, rebuilt after local verification - Luau registry tag bits keep the violation word at 0x7, require() uses a scoped ScriptContext bypass (ReqBypass off at rest), getsenv/gettenv/getscriptthread only accept live threads, and the syn table exposes real request/http_request, protect_gui/unprotect_gui, set/get_thread_identity and queue_on_teleport. In-client run of this exact Module.dll: debUNC v2.14.0 100% (210 passed, 0 failed, 0 missing), ALuauReader 0x7 clean, detect_logger clean with require bypass=1 count 0.",
-    "clientVersion":  "version-a6be0dc9d0dd480e",
+    "version":  "1.0.15",
+    "notes":  "Orion release 1.0.15: module 1.6.3 (direct-memory explorer/remote-spy tree scan, C++ spy watcher, Vanilla icon pack, format-string hardening, filesystem publish exception fix, health watchdog fixes) and emulator hardening (raw-syscall surveillance, ntdll hook startup crash fix); client version version-c1f9d027352b4852; payloads restaged from current build outputs.",
+    "clientVersion":  "version-c1f9d027352b4852",
     "files":  [
                   {
                       "name":  "Module.dll",
-                      "sha256":  "C83F1EFE7390372AFC9BA0AD3EDFFF5B07F502903A9CB1436C6F7A52523880E4",
-                      "size":  5425152
+                      "sha256":  "5C5EE66CC35E16AA0E3041CBEF347AEF2EEF1CADC816BF537FCD0EC1210C088A",
+                      "size":  25328640
                   },
                   {
                       "name":  "RobloxPlayerBeta.dll",
-                      "sha256":  "3705C52BDEA5C11371D52F9564A51C082E3AF9C9E9A5A456DBB18B1B8924F761",
-                      "size":  36481024
+                      "sha256":  "7E561BC16D358B998D03D2A6B3518A32184C1C81C7A8F80FBDC276F204ED0D2D",
+                      "size":  38036992
                   },
                   {
                       "name":  "decompiler.exe",
