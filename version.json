@@ -1,6 +1,6 @@
 {
-    "version": "1.0.17",
-    "notes": "Orion release 1.0.17: emulator refreshed (PR #17 CFG guide, tampered-signature classification fix, P3/P4 hardening) with watermark-stripped payload; client version version-52ce6b53b208434f.",
+    "version": "1.0.18",
+    "notes": "Orion release 1.0.18: emulator CI fix (tampered-signature classification), PR #17 CFG guide, P3/P4 hardening; watermark-stripped payload.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
@@ -10,7 +10,7 @@
         },
         {
             "name": "RobloxPlayerBeta.dll",
-            "sha256": "AEF181793263270DBA09D6155677C24C2A69C9AA1A4E6EF27FF1CF47F8991906",
+            "sha256": "B0A1E61A7ACBA641658DDAF6C264EB98F94EDFD1E83067B59ECC28ECDF1ED545",
             "size": 38086656
         },
         {
