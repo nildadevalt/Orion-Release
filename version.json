@@ -1,22 +1,22 @@
 {
-    "version":  "1.0.15",
-    "notes":  "Orion release 1.0.15: module 1.6.3 (direct-memory explorer/remote-spy tree scan, C++ spy watcher, Vanilla icon pack, format-string hardening, filesystem publish exception fix, health watchdog fixes) and emulator hardening (raw-syscall surveillance, ntdll hook startup crash fix); client version version-c1f9d027352b4852; payloads restaged from current build outputs.",
-    "clientVersion":  "version-c1f9d027352b4852",
-    "files":  [
-                  {
-                      "name":  "Module.dll",
-                      "sha256":  "5C5EE66CC35E16AA0E3041CBEF347AEF2EEF1CADC816BF537FCD0EC1210C088A",
-                      "size":  25328640
-                  },
-                  {
-                      "name":  "RobloxPlayerBeta.dll",
-                      "sha256":  "7E561BC16D358B998D03D2A6B3518A32184C1C81C7A8F80FBDC276F204ED0D2D",
-                      "size":  38036992
-                  },
-                  {
-                      "name":  "decompiler.exe",
-                      "sha256":  "5E8E090766AEEE227CC9579A1D086D825955E23A606795EEB58BAB15C1990990",
-                      "size":  9968128
-                  }
-              ]
+    "version": "1.0.16",
+    "notes": "Orion release 1.0.16: emulator refreshed from bc38188 + PR #17 CFG guide (P3/P4 hardening, telemetry, spoof/response, module trust policy) and watermark-stripped payload; client version version-52ce6b53b208434f.",
+    "clientVersion": "version-52ce6b53b208434f",
+    "files": [
+        {
+            "name": "Module.dll",
+            "sha256": "5C5EE66CC35E16AA0E3041CBEF347AEF2EEF1CADC816BF537FCD0EC1210C088A",
+            "size": 25328640
+        },
+        {
+            "name": "RobloxPlayerBeta.dll",
+            "sha256": "6E5DD17E026BB5CBE8A65990BCED32210D0B1AD219519B4E6C489CC9041364FF",
+            "size": 38086144
+        },
+        {
+            "name": "decompiler.exe",
+            "sha256": "5E8E090766AEEE227CC9579A1D086D825955E23A606795EEB58BAB15C1990990",
+            "size": 9968128
+        }
+    ]
 }
