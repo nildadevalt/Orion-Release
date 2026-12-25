@@ -1,11 +1,11 @@
 {
-    "version": "1.0.19",
-    "notes": "Orion release 1.0.19: Real 3.4.4 API parity - 5 global aliases (get_clipboard, is_executor_thread, get_object_references, restore_signal, get_modules), is_luau/isluau, decompile_async/decompileasync, runfileasync, raknet get_all_send_hooks/get_all_receive_hooks; module 1.6.5 compat.",
+    "version": "1.0.20",
+    "notes": "Orion release 1.0.20: security fix (module 3ba4179) - blocklist bypass via set_thread_identity(2) + loadstring/BindableEvent/Heartbeat/task.defer now blocked; is_executor_state proto-marker symbol mismatch fixed. Plus Real 3.4.4 API parity from 1.0.19.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "98EF9B01B725D37CAD5141A553D8706F1F9A75D92E5E77C85F87573E0DED9C22",
+            "sha256": "0A98893B1281294B0654EB0915614A983AF8B25ADC1880BF66FA2DCE3D071149",
             "size": 25396224
         },
         {
