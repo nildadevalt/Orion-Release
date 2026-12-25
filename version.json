@@ -1,12 +1,12 @@
 {
-    "version": "1.0.18",
-    "notes": "Orion release 1.0.18: emulator CI fix (tampered-signature classification), PR #17 CFG guide, P3/P4 hardening; watermark-stripped payload.",
+    "version": "1.0.19",
+    "notes": "Orion release 1.0.19: Real 3.4.4 API parity - 5 global aliases (get_clipboard, is_executor_thread, get_object_references, restore_signal, get_modules), is_luau/isluau, decompile_async/decompileasync, runfileasync, raknet get_all_send_hooks/get_all_receive_hooks; module 1.6.5 compat.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "5C5EE66CC35E16AA0E3041CBEF347AEF2EEF1CADC816BF537FCD0EC1210C088A",
-            "size": 25328640
+            "sha256": "98EF9B01B725D37CAD5141A553D8706F1F9A75D92E5E77C85F87573E0DED9C22",
+            "size": 25396224
         },
         {
             "name": "RobloxPlayerBeta.dll",
