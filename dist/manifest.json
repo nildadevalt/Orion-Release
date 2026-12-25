@@ -1,7 +1,7 @@
 {
     "app": "Orion",
     "entry": "Orion.exe",
-    "version": "1.0.16",
+    "version": "1.0.17",
     "clientVersion": "version-52ce6b53b208434f",
     "dirs": [
         "bin",
@@ -37,8 +37,8 @@
         },
         {
             "path": "bin/RobloxPlayerBeta.dll",
-            "size": 38086144,
-            "sha256": "6e5dd17e026bb5cbe8a65990bced32210d0b1ad219519b4e6c489cc9041364ff"
+            "size": 38086656,
+            "sha256": "aef181793263270dba09d6155677c24c2a69c9aa1a4e6ef27ff1cf47f8991906"
         },
         {
             "path": "Emoji.Wpf.dll",
