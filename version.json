@@ -1,12 +1,12 @@
 {
-    "version": "1.0.25",
-    "notes": "Orion release 1.0.25: overlay Console tab now shows LogService script print/warn/error output; 1.0.24 RakNet docs parity + globals.",
+    "version": "1.0.26",
+    "notes": "Orion release 1.0.26: script hub card restyle (thumb, badge, verified, stats), robust editor clipboard, getorion.pages.dev origin.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "BA10779FD9EDFB16CC8A82AE506269EB89776057408EE6BEEA284848F8438651",
-            "size": 25252864
+            "sha256": "430887B5BE19202BC38383416B6D0488E99BF650DDDB5D359275FDBC86254D2A",
+            "size": 25257984
         },
         {
             "name": "RobloxPlayerBeta.dll",
