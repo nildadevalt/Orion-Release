@@ -1,12 +1,12 @@
 {
-    "version": "1.0.27",
-    "notes": "Orion release 1.0.27: 16:9 script thumbnails in script hub cards.",
+    "version": "1.0.28",
+    "notes": "Orion release 1.0.28: script hub adds RScripts + HaxHell providers, new script preview modal with banner/preview card, cleaner modal backdrop.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "2E9EFBFF0960CDAEEEDA2033B451FC64FA68CDD5878C2F2E15A624D5D035B884",
-            "size": 25257984
+            "sha256": "C82E6ABD673C2EB6A7B6EE5F9EB994E53DB0509EB2A16C16218514DCE9DE2A95",
+            "size": 25283072
         },
         {
             "name": "RobloxPlayerBeta.dll",
