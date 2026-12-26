@@ -1,12 +1,12 @@
 {
-    "version": "1.0.24",
-    "notes": "Orion release 1.0.24: RakNet table present with is_enabled=false when disabled (Real docs parity), isvalidlevel/validlevel/info globals.",
+    "version": "1.0.25",
+    "notes": "Orion release 1.0.25: overlay Console tab now shows LogService script print/warn/error output; 1.0.24 RakNet docs parity + globals.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "4C218244D260CDC8D26A476C9FCD5B8A51CB126A70991BACA85744CF6850E32C",
-            "size": 25250816
+            "sha256": "BA10779FD9EDFB16CC8A82AE506269EB89776057408EE6BEEA284848F8438651",
+            "size": 25252864
         },
         {
             "name": "RobloxPlayerBeta.dll",

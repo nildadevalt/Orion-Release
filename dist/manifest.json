@@ -1,7 +1,7 @@
 {
     "app": "Orion",
     "entry": "Orion.exe",
-    "version": "1.0.24",
+    "version": "1.0.25",
     "clientVersion": "version-52ce6b53b208434f",
     "dirs": [
         "bin",
@@ -32,8 +32,8 @@
         },
         {
             "path": "bin/Module.dll",
-            "size": 25250816,
-            "sha256": "4c218244d260cdc8d26a476c9fcd5b8a51cb126a70991baca85744cf6850e32c"
+            "size": 25252864,
+            "sha256": "ba10779fd9edfb16cc8a82ae506269eb89776057408ee6beea284848f8438651"
         },
         {
             "path": "bin/RobloxPlayerBeta.dll",
