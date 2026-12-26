@@ -1,11 +1,11 @@
 {
-    "version": "1.0.30",
-    "notes": "Orion release 1.0.30: security/stability review fixes (token CSPRNG, bridge/MCP auth, runonthread VM guard, GC pause VM-thread restore, safe HTTPS redirects, DPAPI account cookies, emulator trust/VEH hardening) and Luau guard/TString fixes.",
+    "version": "1.0.31",
+    "notes": "Orion release 1.0.31: internal UI editor now receives Ctrl+A/C/V/X and Ctrl modifiers (overlay input hook range fixed).",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "6F6E3B6AEA1C59E0FDEF86ADCB207198F769A8467D53A3827E216FE0EEC1FBAA",
+            "sha256": "E7F62E1C0DE2F21676EAC207FE13267F04EBB749C28909C2514E59BDAAEF57F6",
             "size": 25292288
         },
         {
