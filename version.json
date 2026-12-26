@@ -1,12 +1,12 @@
 {
-    "version": "1.0.32",
-    "notes": "Orion release 1.0.32: updated LuauLoadDtcPatch for 52ce6b53b208434f (0x24E5BC0), no more skipped patch log.",
+    "version": "1.0.33",
+    "notes": "Orion release 1.0.33: removed forced 3s full GC causing 60->30fps dips and early-loading freezes.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "601C4E9B57826264F7D07CC7D93A6C2B2892E822B25C1A87146259B8285AC9F7",
-            "size": 25292288
+            "sha256": "C952436E82214C759CE9DA30943C3667BE713D667D9E442271A30DB74595ADD7",
+            "size": 25291264
         },
         {
             "name": "RobloxPlayerBeta.dll",
