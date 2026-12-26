@@ -1,11 +1,11 @@
 {
-    "version": "1.0.31",
-    "notes": "Orion release 1.0.31: internal UI editor now receives Ctrl+A/C/V/X and Ctrl modifiers (overlay input hook range fixed).",
+    "version": "1.0.32",
+    "notes": "Orion release 1.0.32: updated LuauLoadDtcPatch for 52ce6b53b208434f (0x24E5BC0), no more skipped patch log.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "E7F62E1C0DE2F21676EAC207FE13267F04EBB749C28909C2514E59BDAAEF57F6",
+            "sha256": "601C4E9B57826264F7D07CC7D93A6C2B2892E822B25C1A87146259B8285AC9F7",
             "size": 25292288
         },
         {
