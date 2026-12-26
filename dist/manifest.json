@@ -1,7 +1,7 @@
 {
     "app": "Orion",
     "entry": "Orion.exe",
-    "version": "1.0.29",
+    "version": "1.0.30",
     "clientVersion": "version-52ce6b53b208434f",
     "dirs": [
         "bin",
@@ -32,13 +32,13 @@
         },
         {
             "path": "bin/Module.dll",
-            "size": 25288192,
-            "sha256": "39047f85d649f8e8ebb86f6dc09ce006ecbe7e3d12b1f2d1e40520d377a36b06"
+            "size": 25292288,
+            "sha256": "6f6e3b6aea1c59e0fdef86adcb207198f769a8467d53a3827e216fe0eec1fbaa"
         },
         {
             "path": "bin/RobloxPlayerBeta.dll",
-            "size": 38086656,
-            "sha256": "b0a1e61a7acba641658ddaf6c264eb98f94edfd1e83067b59ecc28ecdf1ed545"
+            "size": 38106624,
+            "sha256": "f132cb3087ff804e4ee26f2b3cd4f06febae5158ed4eed054d50766e4452bc38"
         },
         {
             "path": "Emoji.Wpf.dll",

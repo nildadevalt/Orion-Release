@@ -1,17 +1,17 @@
 {
-    "version": "1.0.29",
-    "notes": "Orion release 1.0.29: script modal description/likes from provider (ScriptBlox detail), smoother frosted blur backdrop.",
+    "version": "1.0.30",
+    "notes": "Orion release 1.0.30: security/stability review fixes (token CSPRNG, bridge/MCP auth, runonthread VM guard, GC pause VM-thread restore, safe HTTPS redirects, DPAPI account cookies, emulator trust/VEH hardening) and Luau guard/TString fixes.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "39047F85D649F8E8EBB86F6DC09CE006ECBE7E3D12B1F2D1E40520D377A36B06",
-            "size": 25288192
+            "sha256": "6F6E3B6AEA1C59E0FDEF86ADCB207198F769A8467D53A3827E216FE0EEC1FBAA",
+            "size": 25292288
         },
         {
             "name": "RobloxPlayerBeta.dll",
-            "sha256": "B0A1E61A7ACBA641658DDAF6C264EB98F94EDFD1E83067B59ECC28ECDF1ED545",
-            "size": 38086656
+            "sha256": "F132CB3087FF804E4EE26F2B3CD4F06FEBAE5158ED4EED054D50766E4452BC38",
+            "size": 38106624
         },
         {
             "name": "decompiler.exe",
