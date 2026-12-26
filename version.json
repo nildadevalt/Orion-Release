@@ -1,12 +1,12 @@
 {
-    "version": "1.0.28",
-    "notes": "Orion release 1.0.28: script hub adds RScripts + HaxHell providers, new script preview modal with banner/preview card, cleaner modal backdrop.",
+    "version": "1.0.29",
+    "notes": "Orion release 1.0.29: script modal description/likes from provider (ScriptBlox detail), smoother frosted blur backdrop.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "C82E6ABD673C2EB6A7B6EE5F9EB994E53DB0509EB2A16C16218514DCE9DE2A95",
-            "size": 25283072
+            "sha256": "39047F85D649F8E8EBB86F6DC09CE006ECBE7E3D12B1F2D1E40520D377A36B06",
+            "size": 25288192
         },
         {
             "name": "RobloxPlayerBeta.dll",
