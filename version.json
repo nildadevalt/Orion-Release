@@ -1,12 +1,12 @@
 {
-    "version": "1.0.20",
-    "notes": "Orion release 1.0.20: security fix (module 3ba4179) - blocklist bypass via set_thread_identity(2) + loadstring/BindableEvent/Heartbeat/task.defer now blocked; is_executor_state proto-marker symbol mismatch fixed. Plus Real 3.4.4 API parity from 1.0.19.",
+    "version": "1.0.21",
+    "notes": "Orion release 1.0.21: module 1.6.6 + registry leak fix (d1aa9e9) - getreg/debug.getregistry hide native metamethod closures so index/namecall blocklist cannot be bypassed; includes upstream v1.6.6 / emu_api v3 and previous blocklist + Real API parity fixes.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "0A98893B1281294B0654EB0915614A983AF8B25ADC1880BF66FA2DCE3D071149",
-            "size": 25396224
+            "sha256": "0DC8C98C85460856445A9CA4D7AC500E6A5E8703870B7ED0ABECD6BD387B4962",
+            "size": 25250816
         },
         {
             "name": "RobloxPlayerBeta.dll",
