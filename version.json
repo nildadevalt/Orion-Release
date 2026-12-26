@@ -1,11 +1,11 @@
 {
-    "version": "1.0.26",
-    "notes": "Orion release 1.0.26: script hub card restyle (thumb, badge, verified, stats), robust editor clipboard, getorion.pages.dev origin.",
+    "version": "1.0.27",
+    "notes": "Orion release 1.0.27: 16:9 script thumbnails in script hub cards.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "430887B5BE19202BC38383416B6D0488E99BF650DDDB5D359275FDBC86254D2A",
+            "sha256": "2E9EFBFF0960CDAEEEDA2033B451FC64FA68CDD5878C2F2E15A624D5D035B884",
             "size": 25257984
         },
         {
