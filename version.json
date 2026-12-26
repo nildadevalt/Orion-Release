@@ -1,12 +1,12 @@
 {
-    "version": "1.0.23",
-    "notes": "Orion release 1.0.23: Real/Volt docs parity - global isvalidlevel/validlevel aliases, info() console output; includes 1.0.22 script hub modal fix.",
+    "version": "1.0.24",
+    "notes": "Orion release 1.0.24: RakNet table present with is_enabled=false when disabled (Real docs parity), isvalidlevel/validlevel/info globals.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "4689AEDE875C86CFE6654C4DA52D0B63EBBAD3B418B1F494BB7FB2C05FF6327A",
-            "size": 25250304
+            "sha256": "4C218244D260CDC8D26A476C9FCD5B8A51CB126A70991BACA85744CF6850E32C",
+            "size": 25250816
         },
         {
             "name": "RobloxPlayerBeta.dll",
