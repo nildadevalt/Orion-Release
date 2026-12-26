@@ -1,11 +1,11 @@
 {
-    "version": "1.0.22",
-    "notes": "Orion release 1.0.22: script hub detail modal pinned to viewport (buttons clickable), About editor label updated to built-in ImGuiColorTextEdit, getreg build fix after upstream hooks refactor.",
+    "version": "1.0.23",
+    "notes": "Orion release 1.0.23: Real/Volt docs parity - global isvalidlevel/validlevel aliases, info() console output; includes 1.0.22 script hub modal fix.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "8A8DA8EB68B6B5A3F082002BDF3BAF0C60FCD2CE3D801AD606C2A8ED3B5DA282",
+            "sha256": "4689AEDE875C86CFE6654C4DA52D0B63EBBAD3B418B1F494BB7FB2C05FF6327A",
             "size": 25250304
         },
         {
