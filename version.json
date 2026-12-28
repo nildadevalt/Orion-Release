@@ -1,11 +1,11 @@
 {
-    "version": "1.0.34",
-    "notes": "Orion release 1.0.34: hookmetamethod/oth crash fixes, injector readiness retries, API parity additions, instant internal UI, planet welcome splash (module 1.6.10).",
+    "version": "1.0.35",
+    "notes": "Orion release 1.0.35: module 1.7.0 \u2014 hookmetamethod/oth crash fixes, injector readiness retries, API parity additions, instant internal UI, planet welcome splash.",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "FEF487F16315E9122F7579FAE16DFAEC5593A85FD7BDF3309063D4D429397320",
+            "sha256": "6FF5B629E4F078710636DF14BE66D2D2838F64A245AE993184FC4F0635D45D7A",
             "size": 18208768
         },
         {
