@@ -1,12 +1,12 @@
 {
-    "version": "1.0.33",
-    "notes": "Orion release 1.0.33: removed forced 3s full GC causing 60->30fps dips and early-loading freezes.",
+    "version": "1.0.34",
+    "notes": "Orion release 1.0.34: hookmetamethod/oth crash fixes, injector readiness retries, API parity additions, instant internal UI, planet welcome splash (module 1.6.10).",
     "clientVersion": "version-52ce6b53b208434f",
     "files": [
         {
             "name": "Module.dll",
-            "sha256": "C952436E82214C759CE9DA30943C3667BE713D667D9E442271A30DB74595ADD7",
-            "size": 25291264
+            "sha256": "FEF487F16315E9122F7579FAE16DFAEC5593A85FD7BDF3309063D4D429397320",
+            "size": 18208768
         },
         {
             "name": "RobloxPlayerBeta.dll",

@@ -1,7 +1,7 @@
 {
     "app": "Orion",
     "entry": "Orion.exe",
-    "version": "1.0.33",
+    "version": "1.0.34",
     "clientVersion": "version-52ce6b53b208434f",
     "dirs": [
         "bin",
